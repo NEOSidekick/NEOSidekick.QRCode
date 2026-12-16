@@ -19,7 +19,7 @@ class QrCodeCapacityCalculatorTest extends TestCase
     /**
      * @test
      */
-    public function versionTenWithHighErrorCorrectionMatchesTheLegacyKapschLimit(): void
+    public function versionTenWithHighErrorCorrectionHolds119Bytes(): void
     {
         self::assertSame(119, $this->calculator->getMaximumPayloadBytes(10, EccLevel::H));
     }
