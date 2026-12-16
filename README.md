@@ -9,7 +9,7 @@ NEOSidekick.QRCode generates PNG and SVG QR codes for URLs in Neos projects. It 
 [`chillerlan/php-qrcode`](https://github.com/chillerlan/php-qrcode), supports configurable color themes, and can
 optionally place project-specific logos in the center of generated QR codes.
 
-The package exposes small Fusion helpers that create signed Neos URLs to the QR code endpoint and to a ZIP archive
+The package exposes small Fusion helpers that create Neos URLs to the QR code endpoint and to a ZIP archive
 endpoint for bulk downloads. These package endpoints are intended for authenticated Neos backend usage and are granted
 to `Neos.Neos:AbstractEditor` by default. The package registers its controllers with the Neos backend authentication
 provider so existing editor sessions are evaluated for these routes. It does not override Neos shortcut rendering.
@@ -248,6 +248,7 @@ composer test:unit
 ```
 
 GitHub Actions runs style checks, PHPStan and PHPUnit against Neos 8.3 and 8.4.
+The Composer constraint also allows Neos 9.0, but Neos 9 is not tested yet.
 
 ## License
 
