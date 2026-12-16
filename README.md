@@ -22,6 +22,9 @@ NEOSidekick.QRCode is available via Packagist:
 composer require neosidekick/qrcode
 ```
 
+The package renders PNG files with the PHP `imagick` extension. The optional archive endpoint also needs the `zip`
+extension.
+
 We use semantic versioning, so every breaking change will increase the major version number.
 
 ## Usage
